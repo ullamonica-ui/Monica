@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Mammas TBR Jar 🫙💚🌸</title>
+
+<style>
+:root{
+  --green:#bdf5dc;
+  --pink:#ffd6f1;
+  --text:#2e3b33;
+}
+
+body{
+  margin:0;
+  font-family: system-ui,-apple-system,Segoe UI,Roboto,Arial;
+  background: linear-gradient(135deg,var(--green),var(--pink));
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* CARD */
+.card{
+  background:white;
+  padding:40px;
+  border-radius:28px;
+  box-shadow:0 30px 70px rgba(0,0,0,.15);
+  text-align:center;
+  width:min(820px,95%);
+}
+
+h1{margin:0 0 6px; font-size:34px;}
+.sub{color:#6c8a7a;margin-bottom:26px; font-weight:700;}
+
+/* JAR */
+.jarWrap{display:flex;justify-content:center;margin:28px 0 30px;}
+
+.jar{
+  width:320px;
+  height:430px;
+  position:relative;
+  filter: drop-shadow(0 40px 55px rgba(120,200,170,.35));
+}
+
+.lid{
+  position:absolute;
+  top:0;
+  left:34px;
+  right:34px;
+  height:44px;
+  border-radius:24px;
+  background:linear-gradient(90deg,#7fe4b1,#ff8fd2);
+  box-shadow:0 16px 26px rgba(0,0,0,.08);
+}
+
+.glass{
+  position:absolute;
+  top:36px;
+  left:0;
+  right:0;
+  bottom:0;
+  border-radius:46px;
+  background:rgba(255,255,255,.68);
+  border:3px solid rgba(255,255,255,.92);
+  overflow:hidden;
+  box-shadow: inset 0 0 0 2px rgba(120,200,170,.14);
+}
+
+/* little shine */
+.glass:after{
+  content:"";
+  position:absolute;
+  top:14px; bottom:16px;
+  left:16px;
+  width:22px;
+  border-radius:18px;
+  background: rgba(255,255,255,.28);
+}
+
+/* PAPERS (super full) */
+.paper{
+  position:absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  height: var(--h);
+  background: var(--c);
+  border-radius:10px;
+  opacity:.96;
+  border: 1px solid rgba(0,0,0,.04);
+  box-shadow: 0 10px 18px rgba(0,0,0,.08);
+  transform: rotate(var(--r));
+  animation: floaty var(--d) ease-in-out infinite;
+}
+
+@keyframes floaty{
+  0%,100%{ transform: translateY(0) rotate(var(--r)); }
+  50%{ transform: translateY(-6px) rotate(calc(var(--r) + 2deg)); }
+}
+
+/* BUTTON */
+.btn{
+  padding:14px 30px;
+  font-size:16px;
+  font-weight:900;
+  border:none;
+  border-radius:16px;
+  cursor:pointer;
+  background:linear-gradient(90deg,#7fe4b1,#ff8fd2);
+  box-shadow:0 18px 28px rgba(0,0,0,.08);
+}
+.btn:active{ transform: translateY(1px); }
+
+/* RESULT MODAL */
+#modal{
+  position:fixed;
+  inset:0;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  background:rgba(0,0,0,.2);
+  backdrop-filter: blur(3px);
+  padding:18px;
+}
+
+.postit{
+  background:#fff6a8;
+  padding:26px 24px;
+  border-radius:16px;
+  width:min(520px,92%);
+  box-shadow:0 26px 60px rgba(0,0,0,.22);
+  font-weight:900;
+  font-size:20px;
+  line-height:1.25;
+  transform: rotate(-1deg);
+}
+.postit small{
+  display:block;
+  font-weight:900;
+  opacity:.7;
+  margin-bottom:8px;
+  letter-spacing:.3px;
+}
+
+/* CONFETTI */
+.confetti{
+  position:fixed;
+  width:9px;
+  height:12px;
+  border-radius:3px;
+  animation:fall 1100ms linear forwards;
+  top:-20px;
+  z-index:9999;
+}
+@keyframes fall{
+  to{ transform:translateY(110vh) rotate(720deg); opacity:0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>🫙 Mammas TBR Jar</h1>
+  <div class="sub">Deckare • Krim • Thriller</div>
+
+  <div class="jarWrap">
+    <div class="jar">
+      <div class="lid"></div>
+      <div class="glass">
+        <!-- SUPER FULL JAR: massor av lappar -->
+        <div class="paper" style="--x:40px;--y:80px;--w:56px;--h:34px;--r:-10deg;--c:#fff6a8;--d:3.6s"></div>
+        <div class="paper" style="--x:120px;--y:76px;--w:54px;--h:32px;--r:8deg;--c:#ffd6f1;--d:3.2s"></div>
+        <div class="paper" style="--x:200px;--y:82px;--w:58px;--h:34px;--r:-6deg;--c:#c8ffe8;--d:3.8s"></div>
+        <div class="paper" style="--x:78px;--y:112px;--w:52px;--h:32px;--r:12deg;--c:#e0d0ff;--d:3.1s"></div>
+        <div class="paper" style="--x:162px;--y:112px;--w:54px;--h:32px;--r:-4deg;--c:#fff6a8;--d:3.7s"></div>
+        <div class="paper" style="--x:236px;--y:118px;--w:50px;--h:30px;--r:10deg;--c:#ffd6f1;--d:3.4s"></div>
+
+        <div class="paper" style="--x:34px;--y:146px;--w:54px;--h:32px;--r:6deg;--c:#c8ffe8;--d:3.5s"></div>
+        <div class="paper" style="--x:108px;--y:150px;--w:58px;--h:34px;--r:-12deg;--c:#e0d0ff;--d:3.0s"></div>
+        <div class="paper" style="--x:196px;--y:152px;--w:54px;--h:32px;--r:7deg;--c:#fff6a8;--d:3.9s"></div>
+        <div class="paper" style="--x:250px;--y:160px;--w:50px;--h:30px;--r:-8deg;--c:#c8ffe8;--d:3.3s"></div>
+
+        <div class="paper" style="--x:54px;--y:184px;--w:56px;--h:34px;--r:-6deg;--c:#ffd6f1;--d:3.6s"></div>
+        <div class="paper" style="--x:132px;--y:186px;--w:52px;--h:32px;--r:10deg;--c:#fff6a8;--d:3.1s"></div>
+        <div class="paper" style="--x:206px;--y:190px;--w:58px;--h:34px;--r:-10deg;--c:#e0d0ff;--d:3.8s"></div>
+
+        <div class="paper" style="--x:30px;--y:216px;--w:50px;--h:30px;--r:12deg;--c:#c8ffe8;--d:3.4s"></div>
+        <div class="paper" style="--x:92px;--y:220px;--w:56px;--h:34px;--r:-8deg;--c:#ffd6f1;--d:3.7s"></div>
+        <div class="paper" style="--x:168px;--y:224px;--w:54px;--h:32px;--r:6deg;--c:#fff6a8;--d:3.0s"></div>
+        <div class="paper" style="--x:236px;--y:232px;--w:56px;--h:34px;--r:-12deg;--c:#c8ffe8;--d:3.9s"></div>
+
+        <div class="paper" style="--x:46px;--y:256px;--w:60px;--h:36px;--r:-6deg;--c:#e0d0ff;--d:3.2s"></div>
+        <div class="paper" style="--x:126px;--y:258px;--w:54px;--h:32px;--r:10deg;--c:#ffd6f1;--d:3.6s"></div>
+        <div class="paper" style="--x:206px;--y:264px;--w:58px;--h:34px;--r:-8deg;--c:#fff6a8;--d:3.1s"></div>
+
+        <div class="paper" style="--x:28px;--y:292px;--w:56px;--h:34px;--r:8deg;--c:#c8ffe8;--d:3.8s"></div>
+        <div class="paper" style="--x:98px;--y:298px;--w:52px;--h:32px;--r:-10deg;--c:#e0d0ff;--d:3.3s"></div>
+        <div class="paper" style="--x:160px;--y:300px;--w:58px;--h:34px;--r:6deg;--c:#ffd6f1;--d:3.9s"></div>
+        <div class="paper" style="--x:228px;--y:306px;--w:54px;--h:32px;--r:-7deg;--c:#fff6a8;--d:3.2s"></div>
+
+        <div class="paper" style="--x:46px;--y:332px;--w:54px;--h:32px;--r:-6deg;--c:#fff6a8;--d:3.5s"></div>
+        <div class="paper" style="--x:112px;--y:336px;--w:60px;--h:36px;--r:10deg;--c:#c8ffe8;--d:3.1s"></div>
+        <div class="paper" style="--x:192px;--y:340px;--w:56px;--h:34px;--r:-8deg;--c:#e0d0ff;--d:3.7s"></div>
+
+        <!-- extra bottom layer for “really full” -->
+        <div class="paper" style="--x:24px;--y:366px;--w:64px;--h:38px;--r:6deg;--c:#ffd6f1;--d:3.9s"></div>
+        <div class="paper" style="--x:104px;--y:372px;--w:60px;--h:36px;--r:-10deg;--c:#fff6a8;--d:3.2s"></div>
+        <div class="paper" style="--x:186px;--y:374px;--w:66px;--h:38px;--r:8deg;--c:#c8ffe8;--d:3.6s"></div>
+        <div class="paper" style="--x:244px;--y:378px;--w:60px;--h:36px;--r:-6deg;--c:#e0d0ff;--d:3.1s"></div>
+      </div>
+    </div>
+  </div>
+
+  <button class="btn" onclick="draw()">DRA EN BOK ✨</button>
+</div>
+
+<div id="modal" onclick="this.style.display='none'">
+  <div class="postit" id="result">
+    <small>MAMMAS TBR JAR • NÄSTA BOK</small>
+    —
+  </div>
+</div>
+
+<script>
+const books = [
+  "Camilla Läckberg – Gråterskan",
+  "Camilla Läckberg – En bur av guld",
+  "Camilla Läckberg – Vingar av silver",
+  "Mari Jungstedt – Den sista utposten",
+  "Viveca Sten – Vilseledaren",
+  "Kristina Ohlsson – Stormvakt",
+  "Kristina Ohlsson – Nattankare",
+  "Pascal Engman – Klanen",
+  "Anders de la Motte – Slutet på sommaren",
+  "Anders de la Motte – Rostskogen",
+  "Sara Strömberg – Sot",
+  "Stina Jackson – Silvervägen",
+  "John Ajvide Lindqvist – Vänligheten",
+  "Mats Strandberg – Konferensen",
+  "Freida McFadden – Hembiträdet",
+  "Freida McFadden – Hembiträdets hemlighet",
+  "Lucy Foley – Gästlistan",
+  "Riley Sager – Hon som blev kvar",
+  "Alice Feeney – Rock Paper Scissors",
+  "Gillian Flynn – Gone Girl",
+  "Lars Kepler – (valfri Joona Linna)",
+  "Henning Mankell – (valfri Wallander)"
+];
+
+function confetti(){
+  const colors = ["#ffd6f1","#c8ffe8","#fff6a8","#e0d0ff","#bdf5dc","#ff8fd2"];
+  for(let i=0;i<42;i++){
+    const d=document.createElement("div");
+    d.className="confetti";
+    d.style.left=(Math.random()*100)+"vw";
+    d.style.background=colors[Math.floor(Math.random()*colors.length)];
+    d.style.width=(7+Math.random()*8)+"px";
+    d.style.height=(9+Math.random()*10)+"px";
+    d.style.animationDuration=(850+Math.random()*550)+"ms";
+    document.body.appendChild(d);
+    setTimeout(()=>d.remove(), 1400);
+  }
+}
+
+function draw(){
+  const book = books[Math.floor(Math.random()*books.length)];
+  document.getElementById("result").innerHTML =
+    "<small>MAMMAS TBR JAR • NÄSTA BOK</small>" + book;
+  document.getElementById("modal").style.display="flex";
+  confetti();
+}
+</script>
+
+</body>
+</html>
